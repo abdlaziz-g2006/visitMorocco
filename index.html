@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="VisitMorocco — Discover authentic Moroccan tours, desert camps, medina experiences & luxury riads. Expert local guides, secure booking, best price guarantee.">
+<meta name="keywords" content="Morocco tours, Marrakech, Sahara desert, Fez medina, Morocco travel, Chefchaouen, Morocco holiday packages">
+<meta property="og:title" content="VisitMorocco — Discover the Kingdom">
+<meta property="og:description" content="Ancient medinas, golden dunes, Atlantic shores & Berber hospitality. Book your perfect Morocco experience today.">
+<meta property="og:type" content="website">
+<title>VisitMorocco — Discover the Kingdom</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══════ NAVIGATION ═══════ -->
+<nav id="mainNav">
+  <a href="#" class="logo">Visit<span>Morocco</span></a>
+  <ul class="nav-links">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#experiences">Experiences</a></li>
+    <li><a href="#itinerary">Itinerary</a></li>
+    <li><a href="#blog">Travel Guide</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="setLang(this,'EN')">EN</button>
+      <button class="lang-btn" onclick="setLang(this,'FR')">FR</button>
+      <button class="lang-btn" onclick="setLang(this,'DE')">DE</button>
+      <button class="lang-btn" onclick="setLang(this,'ES')">ES</button>
+    </div>
+    <a href="#booking" class="nav-cta">Book Now</a>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <i class="ti ti-menu-2"></i>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#destinations" onclick="closeMenu()">Destinations</a>
+  <a href="#experiences" onclick="closeMenu()">Experiences</a>
+  <a href="#itinerary" onclick="closeMenu()">Itinerary</a>
+  <a href="#blog" onclick="closeMenu()">Travel Guide</a>
+  <a href="#booking" onclick="closeMenu()">Book Now</a>
+</div>
+
+<!-- ═══════ HERO ═══════ -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-circle1"></div>
+  <div class="hero-circle2"></div>
+  <div class="hero-circle3"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Kingdom of Morocco · Est. 788 AD · North Africa</p>
+    <h1 class="hero-title">Where the <em>Desert</em><br>Meets the <em>Ocean</em></h1>
+    <p class="hero-sub">Ancient medinas, golden dunes, Atlantic shores & Berber hospitality awaits. Discover Morocco with certified local guides.</p>
+    <div class="hero-actions">
+      <a href="#experiences" class="btn-primary"><i class="ti ti-map-2" aria-hidden="true"></i> Explore Tours</a>
+      <a href="#itinerary" class="btn-ghost"><i class="ti ti-calendar" aria-hidden="true"></i> Plan Your Trip</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Discover</span>
+  </div>
+</section>
+
+<!-- ═══════ STATS BAR ═══════ -->
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">14M+</div><div class="stat-label">Visitors Annually</div></div>
+  <div class="stat-item"><div class="stat-num">120+</div><div class="stat-label">Curated Tours</div></div>
+  <div class="stat-item"><div class="stat-num">4.9★</div><div class="stat-label">Average Rating</div></div>
+  <div class="stat-item"><div class="stat-num">18</div><div class="stat-label">UNESCO World Heritage Sites</div></div>
+</div>
+
+<!-- ═══════ DESTINATIONS ═══════ -->
+<section class="section destinations" id="destinations">
+  <div class="dest-header">
+    <div>
+      <p class="section-label">Top Destinations</p>
+      <h2 class="section-title">Explore the<br><em>Kingdom</em></h2>
+    </div>
+    <a href="#" class="view-all">View all 22 destinations →</a>
+  </div>
+  <div class="dest-grid">
+    <div class="dest-card" onclick="openDestModal('marrakech')">
+      <div class="dest-bg bg-marrakech"><span class="dest-emoji">🕌</span></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-info">
+        <div class="dest-tag">Imperial City · From $280/person</div>
+        <div class="dest-name">Marrakech</div>
+        <p class="dest-desc">Jamaa el-Fna · Bahia Palace · Souks · Riads</p>
+      </div>
+    </div>
+    <div class="dest-card" onclick="openDestModal('fez')">
+      <div class="dest-bg bg-fez" style="height:100%"><span class="dest-emoji" style="font-size:3.5rem">🏛️</span></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-info">
+        <div class="dest-tag">Medieval Medina · From $220</div>
+        <div class="dest-name">Fez</div>
+      </div>
+    </div>
+    <div class="dest-card" onclick="openDestModal('chefchaouen')">
+      <div class="dest-bg bg-chefchaouen" style="height:100%"><span class="dest-emoji" style="font-size:3.5rem">🩵</span></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-info">
+        <div class="dest-tag">Blue City · From $180</div>
+        <div class="dest-name">Chefchaouen</div>
+      </div>
+    </div>
+    <div class="dest-card" onclick="openDestModal('sahara')">
+      <div class="dest-bg bg-sahara" style="height:100%"><span class="dest-emoji" style="font-size:3rem">🐪</span></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-info">
+        <div class="dest-tag">Desert Adventure · From $390</div>
+        <div class="dest-name">Sahara Desert</div>
+      </div>
+    </div>
+    <div class="dest-card" onclick="openDestModal('essaouira')">
+      <div class="dest-bg bg-essaouira" style="height:100%"><span class="dest-emoji" style="font-size:3rem">⛵</span></div>
+      <div class="dest-overlay"></div>
+      <div class="dest-info">
+        <div class="dest-tag">Coastal Gem · From $195</div>
+        <div class="dest-name">Essaouira</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ EXPERIENCES ═══════ -->
+<section class="section experiences" id="experiences">
+  <p class="section-label">Curated Experiences</p>
+  <h2 class="section-title">Authentic <em>Journeys</em></h2>
+  <div class="exp-grid">
+    <div class="exp-card">
+      <div class="exp-badge">Bestseller</div>
+      <div class="exp-icon"><i class="ti ti-moon-stars" aria-hidden="true"></i></div>
+      <h3 class="exp-title">Sahara Overnight Camp</h3>
+      <p class="exp-desc">Sleep under a million stars in a luxury Berber camp. Camel trek at sunset, traditional live music & authentic tagine dinner included.</p>
+      <div class="exp-price">
+        <div><div class="price-amt">$490</div><div class="price-per">per person</div></div>
+        <a href="#" class="book-exp" onclick="openBookingModal('Sahara Overnight Camp','490')">Book Now →</a>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon"><i class="ti ti-chef-hat" aria-hidden="true"></i></div>
+      <h3 class="exp-title">Marrakech Cooking Class</h3>
+      <p class="exp-desc">Learn to make tagine, pastilla & mint tea with a local family. Market tour & full lunch included in this immersive half-day experience.</p>
+      <div class="exp-price">
+        <div><div class="price-amt">$75</div><div class="price-per">per person</div></div>
+        <a href="#" class="book-exp" onclick="openBookingModal('Marrakech Cooking Class','75')">Book Now →</a>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon"><i class="ti ti-trekking" aria-hidden="true"></i></div>
+      <h3 class="exp-title">Atlas Mountains Trek</h3>
+      <p class="exp-desc">Multi-day hike through Berber villages, mountain passes, and Toubkal National Park. Mule support & gîte accommodation included.</p>
+      <div class="exp-price">
+        <div><div class="price-amt">$280</div><div class="price-per">3 days</div></div>
+        <a href="#" class="book-exp" onclick="openBookingModal('Atlas Mountains Trek','280')">Book Now →</a>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-badge">New</div>
+      <div class="exp-icon"><i class="ti ti-camera" aria-hidden="true"></i></div>
+      <h3 class="exp-title">Photography Tour — Fez</h3>
+      <p class="exp-desc">Capture the world's largest car-free urban area with a professional photographer guide. Gain unique access to artisan workshops.</p>
+      <div class="exp-price">
+        <div><div class="price-amt">$145</div><div class="price-per">full day</div></div>
+        <a href="#" class="book-exp" onclick="openBookingModal('Photography Tour Fez','145')">Book Now →</a>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon"><i class="ti ti-spa" aria-hidden="true"></i></div>
+      <h3 class="exp-title">Traditional Hammam</h3>
+      <p class="exp-desc">Authentic Moroccan spa ritual — black soap scrub, rhassoul clay, argan oil massage in a 17th-century bathhouse. Pure rejuvenation.</p>
+      <div class="exp-price">
+        <div><div class="price-amt">$55</div><div class="price-per">per person</div></div>
+        <a href="#" class="book-exp" onclick="openBookingModal('Traditional Hammam','55')">Book Now →</a>
+      </div>
+    </div>
+    <div class="exp-card">
+      <div class="exp-icon"><i class="ti ti-horse" aria-hidden="true"></i></div>
+      <h3 class="exp-title">Coastal Horse Ride</h3>
+      <p class="exp-desc">Gallop along Essaouira's windswept Atlantic beach at sunset with certified instructors. Suitable for all levels, helmets provided.</p>
+      <div class="exp-price">
+        <div><div class="price-amt">$95</div><div class="price-per">2 hours</div></div>
+        <a href="#" class="book-exp" onclick="openBookingModal('Coastal Horse Ride','95')">Book Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ BOOKING ENGINE ═══════ -->
+<section class="booking-section" id="booking">
+  <div class="booking-inner">
+    <div class="booking-header">
+      <h2 class="booking-title">Find Your Perfect Morocco Experience</h2>
+      <div style="font-size:0.78rem;color:rgba(255,255,255,0.3);text-align:right">
+        <div>🔒 Secure booking</div>
+        <div style="margin-top:2px">Free cancellation 48h before</div>
+      </div>
+    </div>
+    <div class="booking-card">
+      <div class="tab-nav">
+        <button class="tab-btn active" onclick="switchTab(this)">Tours & Packages</button>
+        <button class="tab-btn" onclick="switchTab(this)">Day Experiences</button>
+        <button class="tab-btn" onclick="switchTab(this)">Private Transfers</button>
+        <button class="tab-btn" onclick="switchTab(this)">Riad Hotels</button>
+        <button class="tab-btn" onclick="switchTab(this)">Desert Camps</button>
+      </div>
+      <div class="booking-form">
+        <div class="form-group">
+          <label>Destination</label>
+          <select>
+            <option>All of Morocco</option>
+            <option>Marrakech</option>
+            <option>Fez &amp; Meknes</option>
+            <option>Sahara Desert</option>
+            <option>Chefchaouen</option>
+            <option>Essaouira</option>
+            <option>Casablanca</option>
+            <option>Rabat</option>
+            <option>Agadir</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Travel Date</label>
+          <input type="date">
+        </div>
+        <div class="form-group">
+          <label>Duration</label>
+          <select>
+            <option>Any duration</option>
+            <option>Half day</option>
+            <option>Full day</option>
+            <option>2–3 days</option>
+            <option>4–7 days</option>
+            <option>7–14 days</option>
+            <option>14+ days</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Travelers</label>
+          <select>
+            <option>1 person</option>
+            <option>2 people</option>
+            <option>3–5 people</option>
+            <option>6–10 people</option>
+            <option>Group 10+</option>
+          </select>
+        </div>
+        <button class="search-btn" onclick="handleSearch()">
+          <i class="ti ti-search" aria-hidden="true"></i> Search
+        </button>
+      </div>
+      <div class="booking-tags">
+        <span class="tag active" onclick="toggleTag(this)">Family-Friendly</span>
+        <span class="tag" onclick="toggleTag(this)">Luxury</span>
+        <span class="tag" onclick="toggleTag(this)">Adventure</span>
+        <span class="tag" onclick="toggleTag(this)">Cultural &amp; Heritage</span>
+        <span class="tag" onclick="toggleTag(this)">Photography</span>
+        <span class="tag" onclick="toggleTag(this)">Honeymoon</span>
+        <span class="tag" onclick="toggleTag(this)">Solo Travel</span>
+        <span class="tag" onclick="toggleTag(this)">Budget</span>
+        <span class="tag" onclick="toggleTag(this)">Accessible</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ ITINERARY ═══════ -->
+<section class="section itinerary" id="itinerary">
+  <p class="section-label">Sample Itinerary</p>
+  <h2 class="section-title">10 Days in <em>Morocco</em></h2>
+  <div class="itin-layout">
+    <div class="itin-days" id="dayList">
+      <div class="itin-day active" onclick="selectDay(this,0)">
+        <div class="day-label">Days 1–2</div>
+        <div class="day-title">Marrakech — The Pink City</div>
+      </div>
+      <div class="itin-day" onclick="selectDay(this,1)">
+        <div class="day-label">Day 3</div>
+        <div class="day-title">Ait Benhaddou Kasbah</div>
+      </div>
+      <div class="itin-day" onclick="selectDay(this,2)">
+        <div class="day-label">Days 4–5</div>
+        <div class="day-title">Sahara Desert, Merzouga</div>
+      </div>
+      <div class="itin-day" onclick="selectDay(this,3)">
+        <div class="day-label">Days 6–7</div>
+        <div class="day-title">Fez — Medieval Medina</div>
+      </div>
+      <div class="itin-day" onclick="selectDay(this,4)">
+        <div class="day-label">Day 8</div>
+        <div class="day-title">Chefchaouen Blue City</div>
+      </div>
+      <div class="itin-day" onclick="selectDay(this,5)">
+        <div class="day-label">Days 9–10</div>
+        <div class="day-title">Essaouira &amp; Farewell</div>
+      </div>
+    </div>
+    <div class="itin-detail">
+      <div class="itin-day-num" id="dayNum">01</div>
+      <div class="itin-day-title" id="dayTitle">Marrakech — The Pink City</div>
+      <p class="itin-desc" id="dayDesc">Arrive in Marrakech, check into your riad in the heart of the medina. Explore the legendary Djemaa el-Fna square as it comes alive at dusk with storytellers, musicians and street food.</p>
+      <div class="itin-activities" id="dayActivities"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ TRUST & PAYMENT ═══════ -->
+<section class="trust-section">
+  <div class="trust-header">
+    <p class="section-label" style="justify-content:center;display:flex">Why Book With Us</p>
+    <h2 class="section-title" style="text-align:center;font-size:2.2rem">Trusted by <em>50,000+</em> Travelers</h2>
+  </div>
+  <div class="trust-grid">
+    <div class="trust-item">
+      <i class="ti ti-shield-check trust-icon" aria-hidden="true"></i>
+      <div class="trust-title">Secure Payments</div>
+      <div class="trust-desc">SSL-encrypted checkout. Your card data is never stored on our servers. PCI-DSS compliant.</div>
+    </div>
+    <div class="trust-item">
+      <i class="ti ti-rotate-clockwise trust-icon" aria-hidden="true"></i>
+      <div class="trust-title">Free Cancellation</div>
+      <div class="trust-desc">Cancel up to 48 hours before your tour for a full refund. No hidden fees, no questions asked.</div>
+    </div>
+    <div class="trust-item">
+      <i class="ti ti-headset trust-icon" aria-hidden="true"></i>
+      <div class="trust-title">24/7 Local Support</div>
+      <div class="trust-desc">Our Morocco-based team is available around the clock via WhatsApp, phone & email.</div>
+    </div>
+    <div class="trust-item">
+      <i class="ti ti-award trust-icon" aria-hidden="true"></i>
+      <div class="trust-title">Best Price Guarantee</div>
+      <div class="trust-desc">Found the same tour cheaper? We'll match the price and give you an extra 5% discount.</div>
+    </div>
+  </div>
+  <div class="payment-section">
+    <p class="payment-label">Accepted payment methods</p>
+    <div class="payment-methods">
+      <div class="pay-badge">💳 Visa</div>
+      <div class="pay-badge">💳 Mastercard</div>
+      <div class="pay-badge">💳 Amex</div>
+      <div class="pay-badge">🅿 PayPal</div>
+      <div class="pay-badge">🍎 Apple Pay</div>
+      <div class="pay-badge">🤖 Google Pay</div>
+      <div class="pay-badge">🏦 Bank Transfer</div>
+      <div class="pay-badge">🔒 3D Secure</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ TESTIMONIALS ═══════ -->
+<section class="testimonials">
+  <div class="test-header">
+    <p class="section-label" style="justify-content:center;display:flex">Traveler Reviews</p>
+    <h2 class="section-title" style="color:#fff;text-align:center;font-size:2.5rem">Real <em style="color:var(--gold2)">Stories</em></h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"The Sahara overnight was life-changing. Waking up to sunrise over the dunes with Berber tea — something I'll never forget as long as I live."</p>
+      <div class="test-author">
+        <div class="test-avatar" style="background:linear-gradient(135deg,var(--gold),var(--terracotta))">SL</div>
+        <div><div class="test-name">Sophie Laurent</div><div class="test-from">🇫🇷 Paris, France · Sahara Camp</div></div>
+      </div>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Our guide in Fez was extraordinary — a walking encyclopedia of Moroccan history. The cooking class was the undisputed highlight for the whole family."</p>
+      <div class="test-author">
+        <div class="test-avatar" style="background:linear-gradient(135deg,#256B7A,#1A4A5C)">JM</div>
+        <div><div class="test-name">James Mitchell</div><div class="test-from">🇬🇧 London, UK · 7-Day Tour</div></div>
+      </div>
+    </div>
+    <div class="test-card">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"From booking to the return flight — absolutely flawless. The private riad in Marrakech exceeded every expectation. Already planning my second Morocco trip!"</p>
+      <div class="test-author">
+        <div class="test-avatar" style="background:linear-gradient(135deg,#4A78C8,#2150A0)">AK</div>
+        <div><div class="test-name">Anna Kowalski</div><div class="test-from">🇩🇪 Berlin, Germany · Honeymoon</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ BLOG / TRAVEL GUIDE ═══════ -->
+<section class="blog-section" id="blog">
+  <p class="section-label">Travel Guide</p>
+  <h2 class="section-title">Insider <em>Knowledge</em></h2>
+  <div class="blog-grid">
+    <div class="blog-card">
+      <div class="blog-img bg-marrakech">🕌</div>
+      <div class="blog-body">
+        <div class="blog-meta">Marrakech · 8 min read</div>
+        <h3 class="blog-title">The Ultimate Guide to Marrakech's Souks</h3>
+        <p class="blog-excerpt">Navigate the labyrinthine medina like a local — from the spice market to the dyers' quarter. Bargaining tips included.</p>
+        <a href="#" class="blog-read">Read Article →</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img bg-sahara">🐪</div>
+      <div class="blog-body">
+        <div class="blog-meta">Sahara · 6 min read</div>
+        <h3 class="blog-title">When to Visit the Sahara: A Seasonal Guide</h3>
+        <p class="blog-excerpt">October to April is peak desert season. Learn how temperature, dunes and crowds vary month by month.</p>
+        <a href="#" class="blog-read">Read Article →</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img bg-fez">🏛️</div>
+      <div class="blog-body">
+        <div class="blog-meta">Culture · 10 min read</div>
+        <h3 class="blog-title">Moroccan Food You Must Try Before You Leave</h3>
+        <p class="blog-excerpt">From bastilla to msemen, harira to mechoui — a complete guide to the flavors of the Kingdom.</p>
+        <a href="#" class="blog-read">Read Article →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ BUSINESS MODEL ═══════ -->
+<section class="business-section">
+  <p class="section-label">Business Model</p>
+  <h2 class="section-title" style="font-size:1.8rem">Revenue <em>Streams</em></h2>
+  <div class="profit-grid">
+    <div class="profit-card">
+      <i class="ti ti-map-route profit-icon" aria-hidden="true"></i>
+      <div class="profit-title">Tour Commissions</div>
+      <div class="profit-amount">15–30%</div>
+      <div class="profit-desc">Per booking from partner operators</div>
+    </div>
+    <div class="profit-card">
+      <i class="ti ti-building profit-icon" aria-hidden="true"></i>
+      <div class="profit-title">Riad Partnerships</div>
+      <div class="profit-amount">10–20%</div>
+      <div class="profit-desc">Hotel & accommodation referral fees</div>
+    </div>
+    <div class="profit-card">
+      <i class="ti ti-ad profit-icon" aria-hidden="true"></i>
+      <div class="profit-title">Sponsored Listings</div>
+      <div class="profit-amount">$299+/mo</div>
+      <div class="profit-desc">Featured placement for tour operators</div>
+    </div>
+    <div class="profit-card">
+      <i class="ti ti-crown profit-icon" aria-hidden="true"></i>
+      <div class="profit-title">VIP Membership</div>
+      <div class="profit-amount">$49/yr</div>
+      <div class="profit-desc">Exclusive deals & priority support</div>
+    </div>
+    <div class="profit-card">
+      <i class="ti ti-shopping-bag profit-icon" aria-hidden="true"></i>
+      <div class="profit-title">Artisan Shop</div>
+      <div class="profit-amount">40% margin</div>
+      <div class="profit-desc">Curated authentic Moroccan crafts</div>
+    </div>
+  </div>
+  <div class="tech-tags">
+    <div class="tech-tag"><i class="ti ti-chart-bar"></i> SEO Optimized</div>
+    <div class="tech-tag"><i class="ti ti-language"></i> 6 Languages</div>
+    <div class="tech-tag"><i class="ti ti-device-mobile"></i> Mobile-First</div>
+    <div class="tech-tag"><i class="ti ti-brand-google"></i> Google Analytics 4</div>
+    <div class="tech-tag"><i class="ti ti-world"></i> Multi-Currency</div>
+    <div class="tech-tag"><i class="ti ti-star"></i> TripAdvisor Integration</div>
+    <div class="tech-tag"><i class="ti ti-brand-whatsapp"></i> WhatsApp Support</div>
+    <div class="tech-tag"><i class="ti ti-lock"></i> SSL Secure</div>
+  </div>
+</section>
+
+<!-- ═══════ NEWSLETTER ═══════ -->
+<section class="newsletter" id="contact">
+  <h2 class="nl-title">Start Your Morocco Journey</h2>
+  <p class="nl-sub">Get exclusive deals, hidden gems & expert travel tips delivered to your inbox.<br>Join 28,000+ travelers already subscribed.</p>
+  <div class="nl-form">
+    <input class="nl-input" type="email" placeholder="Your email address" id="nlEmail">
+    <button class="nl-btn" onclick="handleSubscribe()">Subscribe</button>
+  </div>
+  <p class="nl-privacy">No spam, ever. Unsubscribe at any time. View our <a href="#" style="color:rgba(255,255,255,0.55)">Privacy Policy</a>.</p>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="footer-logo">Visit<span>Morocco</span></a>
+      <p class="footer-desc">Your trusted gateway to authentic Moroccan travel experiences. Licensed by the Ministry of Tourism of the Kingdom of Morocco.</p>
+      <div class="footer-badge"><i class="ti ti-certificate" aria-hidden="true"></i> Licensed Tour Operator #MT-2024-1847</div>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Facebook"><i class="ti ti-brand-facebook" aria-hidden="true"></i></a>
+        <a href="#" aria-label="TikTok"><i class="ti ti-brand-tiktok" aria-hidden="true"></i></a>
+        <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Pinterest"><i class="ti ti-brand-pinterest" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Destinations</h4>
+      <ul>
+        <li><a href="#">Marrakech</a></li>
+        <li><a href="#">Fez &amp; Meknes</a></li>
+        <li><a href="#">Sahara Desert</a></li>
+        <li><a href="#">Chefchaouen</a></li>
+        <li><a href="#">Casablanca</a></li>
+        <li><a href="#">Essaouira</a></li>
+        <li><a href="#">Agadir</a></li>
+        <li><a href="#">Rabat</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Experiences</h4>
+      <ul>
+        <li><a href="#">Desert Camps</a></li>
+        <li><a href="#">Cooking Classes</a></li>
+        <li><a href="#">Trekking Tours</a></li>
+        <li><a href="#">Riad Stays</a></li>
+        <li><a href="#">Photography Tours</a></li>
+        <li><a href="#">Family Packages</a></li>
+        <li><a href="#">Honeymoon Specials</a></li>
+        <li><a href="#">Group Tours</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Traveler Help</h4>
+      <ul>
+        <li><a href="#">Visa Information</a></li>
+        <li><a href="#">Best Time to Visit</a></li>
+        <li><a href="#">Getting Around</a></li>
+        <li><a href="#">Safety Tips</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+        <li><a href="#">List Your Tour</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 VisitMorocco. All rights reserved. Made with ❤️ for Morocco.</span>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+      <a href="#">Sitemap</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════ BOOKING MODAL ═══════ -->
+<div class="modal-overlay" id="bookingModal" onclick="closeModal(event)">
+  <div class="modal">
+    <div class="modal-header">
+      <h3 class="modal-title" id="modalTitle">Book Experience</h3>
+      <button class="modal-close" onclick="closeBookingModal()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-field">
+        <label>Full Name</label>
+        <input type="text" placeholder="Your full name">
+      </div>
+      <div class="modal-field">
+        <label>Email Address</label>
+        <input type="email" placeholder="your@email.com">
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div class="modal-field">
+          <label>Date</label>
+          <input type="date">
+        </div>
+        <div class="modal-field">
+          <label>Number of People</label>
+          <select>
+            <option>1 person</option>
+            <option>2 people</option>
+            <option>3 people</option>
+            <option>4+ people</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-field">
+        <label>Special Requests (optional)</label>
+        <textarea placeholder="Dietary requirements, accessibility needs, etc."></textarea>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <div>
+        <div class="modal-price-label">Total from</div>
+        <div class="modal-price" id="modalPrice">$0</div>
+      </div>
+      <button class="btn-confirm" onclick="confirmBooking()">
+        <i class="ti ti-lock" aria-hidden="true"></i> Proceed to Payment
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════ DESTINATION MODAL ═══════ -->
+<div class="modal-overlay" id="destModal" onclick="closeModal(event)">
+  <div class="modal" style="max-width:580px">
+    <div class="modal-header" id="destModalHeader">
+      <h3 class="modal-title" id="destModalTitle">Destination</h3>
+      <button class="modal-close" onclick="closeDestModal()" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body" id="destModalBody"></div>
+  </div>
+</div>
+
+<!-- ═══════ BACK TO TOP ═══════ -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <i class="ti ti-arrow-up" aria-hidden="true"></i>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
